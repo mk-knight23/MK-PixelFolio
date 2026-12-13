@@ -1,3 +1,5 @@
+![MK-PixelFolio — project banner](assets/banner.svg)
+
 # Frontend Engineer Portfolio — Kazi Musharraf (MK Knight)
 
 A frontend engineer portfolio focused on **React, motion design, UI/UX craft and design systems** — cinematic, motion-driven interfaces with full-screen video backgrounds, glassmorphism and a liquid mouse-trail effect.
